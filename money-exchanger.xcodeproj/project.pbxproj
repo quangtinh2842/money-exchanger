@@ -1,0 +1,1249 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		FA41076F2F3CE1BF00B6B60A /* Fetcher.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA41076E2F3CE1BF00B6B60A /* Fetcher.swift */; };
+		FA4107702F3CE1BF00B6B60A /* Fetcher.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA41076E2F3CE1BF00B6B60A /* Fetcher.swift */; };
+		FA4107712F3CE1BF00B6B60A /* Fetcher.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA41076E2F3CE1BF00B6B60A /* Fetcher.swift */; };
+		FA4107732F3CEBF500B6B60A /* EurRatesJsonMapper.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA4107722F3CEBF500B6B60A /* EurRatesJsonMapper.swift */; };
+		FA4107742F3CEBF500B6B60A /* EurRatesJsonMapper.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA4107722F3CEBF500B6B60A /* EurRatesJsonMapper.swift */; };
+		FA4107752F3CEBF500B6B60A /* EurRatesJsonMapper.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA4107722F3CEBF500B6B60A /* EurRatesJsonMapper.swift */; };
+		FA4765BD2F39E25000578D90 /* CommonTypes.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA4765BC2F39E25000578D90 /* CommonTypes.swift */; };
+		FA4765BE2F39E25000578D90 /* CommonTypes.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA4765BC2F39E25000578D90 /* CommonTypes.swift */; };
+		FA4765BF2F39E25000578D90 /* CommonTypes.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA4765BC2F39E25000578D90 /* CommonTypes.swift */; };
+		FA5986D62F3DB7B1006F21BE /* EurRatesXmlMapper.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA5986D52F3DB7B1006F21BE /* EurRatesXmlMapper.swift */; };
+		FA5986D72F3DB7B1006F21BE /* EurRatesXmlMapper.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA5986D52F3DB7B1006F21BE /* EurRatesXmlMapper.swift */; };
+		FA5986D82F3DB7B1006F21BE /* EurRatesXmlMapper.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA5986D52F3DB7B1006F21BE /* EurRatesXmlMapper.swift */; };
+		FA6E02B22F3888CD0050E896 /* money_exchangerApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA6E02B12F3888CD0050E896 /* money_exchangerApp.swift */; };
+		FA6E02B62F3888D00050E896 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = FA6E02B52F3888D00050E896 /* Assets.xcassets */; };
+		FA6E02B92F3888D00050E896 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = FA6E02B82F3888D00050E896 /* Preview Assets.xcassets */; };
+		FA6E02C32F3888D10050E896 /* money_exchangerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA6E02C22F3888D10050E896 /* money_exchangerTests.swift */; };
+		FA6E02CD2F3888D10050E896 /* money_exchangerUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA6E02CC2F3888D10050E896 /* money_exchangerUITests.swift */; };
+		FA6E02CF2F3888D10050E896 /* money_exchangerUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA6E02CE2F3888D10050E896 /* money_exchangerUITestsLaunchTests.swift */; };
+		FAB8C4C42F3C5CCD00ED6920 /* Country.swift in Sources */ = {isa = PBXBuildFile; fileRef = FAB8C4C32F3C5CCD00ED6920 /* Country.swift */; };
+		FAB8C4C52F3C5CCD00ED6920 /* Country.swift in Sources */ = {isa = PBXBuildFile; fileRef = FAB8C4C32F3C5CCD00ED6920 /* Country.swift */; };
+		FAB8C4C62F3C5CCD00ED6920 /* Country.swift in Sources */ = {isa = PBXBuildFile; fileRef = FAB8C4C32F3C5CCD00ED6920 /* Country.swift */; };
+		FAB8C4C92F3C5D0D00ED6920 /* ObjectMapper in Frameworks */ = {isa = PBXBuildFile; productRef = FAB8C4C82F3C5D0D00ED6920 /* ObjectMapper */; };
+		FAB8C4CB2F3C5EF800ED6920 /* Currency.swift in Sources */ = {isa = PBXBuildFile; fileRef = FAB8C4CA2F3C5EF800ED6920 /* Currency.swift */; };
+		FAB8C4CC2F3C5EF800ED6920 /* Currency.swift in Sources */ = {isa = PBXBuildFile; fileRef = FAB8C4CA2F3C5EF800ED6920 /* Currency.swift */; };
+		FAB8C4CD2F3C5EF800ED6920 /* Currency.swift in Sources */ = {isa = PBXBuildFile; fileRef = FAB8C4CA2F3C5EF800ED6920 /* Currency.swift */; };
+		FAB8C4CF2F3C5FE700ED6920 /* CountriesStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = FAB8C4CE2F3C5FE700ED6920 /* CountriesStore.swift */; };
+		FAB8C4D02F3C5FE700ED6920 /* CountriesStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = FAB8C4CE2F3C5FE700ED6920 /* CountriesStore.swift */; };
+		FAB8C4D12F3C5FE700ED6920 /* CountriesStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = FAB8C4CE2F3C5FE700ED6920 /* CountriesStore.swift */; };
+		FABCA9562F3B37D6005A163B /* MainViewObserver.swift in Sources */ = {isa = PBXBuildFile; fileRef = FABCA9552F3B37D6005A163B /* MainViewObserver.swift */; };
+		FABCA9572F3B37D6005A163B /* MainViewObserver.swift in Sources */ = {isa = PBXBuildFile; fileRef = FABCA9552F3B37D6005A163B /* MainViewObserver.swift */; };
+		FABCA9582F3B37D6005A163B /* MainViewObserver.swift in Sources */ = {isa = PBXBuildFile; fileRef = FABCA9552F3B37D6005A163B /* MainViewObserver.swift */; };
+		FACBCED92F3E3242004754F5 /* AEXML in Frameworks */ = {isa = PBXBuildFile; productRef = FACBCED82F3E3242004754F5 /* AEXML */; };
+		FACBCEDB2F3E3606004754F5 /* CurrenciesStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = FACBCEDA2F3E3606004754F5 /* CurrenciesStore.swift */; };
+		FACBCEDC2F3E3606004754F5 /* CurrenciesStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = FACBCEDA2F3E3606004754F5 /* CurrenciesStore.swift */; };
+		FACBCEDD2F3E3606004754F5 /* CurrenciesStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = FACBCEDA2F3E3606004754F5 /* CurrenciesStore.swift */; };
+		FACE9CEF2F45E9EF00A964A7 /* AlertToast in Frameworks */ = {isa = PBXBuildFile; productRef = FACE9CEE2F45E9EF00A964A7 /* AlertToast */; };
+		FAE434052F38B0D700FBF86B /* MainView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FAE434042F38B0D700FBF86B /* MainView.swift */; };
+		FAE434062F38B0D700FBF86B /* MainView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FAE434042F38B0D700FBF86B /* MainView.swift */; };
+		FAE434072F38B0D700FBF86B /* MainView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FAE434042F38B0D700FBF86B /* MainView.swift */; };
+		FAE434442F38B12B00FBF86B /* Roboto-Medium.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FAE4340A2F38B12B00FBF86B /* Roboto-Medium.ttf */; };
+		FAE434452F38B12B00FBF86B /* Roboto-Medium.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FAE4340A2F38B12B00FBF86B /* Roboto-Medium.ttf */; };
+		FAE434462F38B12B00FBF86B /* Roboto-Medium.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FAE4340A2F38B12B00FBF86B /* Roboto-Medium.ttf */; };
+		FAE434472F38B12B00FBF86B /* Roboto_SemiCondensed-ExtraLightItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FAE4340B2F38B12B00FBF86B /* Roboto_SemiCondensed-ExtraLightItalic.ttf */; };
+		FAE434482F38B12B00FBF86B /* Roboto_SemiCondensed-ExtraLightItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FAE4340B2F38B12B00FBF86B /* Roboto_SemiCondensed-ExtraLightItalic.ttf */; };
+		FAE434492F38B12B00FBF86B /* Roboto_SemiCondensed-ExtraLightItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FAE4340B2F38B12B00FBF86B /* Roboto_SemiCondensed-ExtraLightItalic.ttf */; };
+		FAE4344A2F38B12B00FBF86B /* Roboto_Condensed-ExtraLightItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FAE4340C2F38B12B00FBF86B /* Roboto_Condensed-ExtraLightItalic.ttf */; };
+		FAE4344B2F38B12B00FBF86B /* Roboto_Condensed-ExtraLightItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FAE4340C2F38B12B00FBF86B /* Roboto_Condensed-ExtraLightItalic.ttf */; };
+		FAE4344C2F38B12B00FBF86B /* Roboto_Condensed-ExtraLightItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FAE4340C2F38B12B00FBF86B /* Roboto_Condensed-ExtraLightItalic.ttf */; };
+		FAE4344D2F38B12B00FBF86B /* Roboto_SemiCondensed-BoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FAE4340D2F38B12B00FBF86B /* Roboto_SemiCondensed-BoldItalic.ttf */; };
+		FAE4344E2F38B12B00FBF86B /* Roboto_SemiCondensed-BoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FAE4340D2F38B12B00FBF86B /* Roboto_SemiCondensed-BoldItalic.ttf */; };
+		FAE4344F2F38B12B00FBF86B /* Roboto_SemiCondensed-BoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FAE4340D2F38B12B00FBF86B /* Roboto_SemiCondensed-BoldItalic.ttf */; };
+		FAE434502F38B12B00FBF86B /* Roboto_Condensed-ExtraBoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FAE4340E2F38B12B00FBF86B /* Roboto_Condensed-ExtraBoldItalic.ttf */; };
+		FAE434512F38B12B00FBF86B /* Roboto_Condensed-ExtraBoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FAE4340E2F38B12B00FBF86B /* Roboto_Condensed-ExtraBoldItalic.ttf */; };
+		FAE434522F38B12B00FBF86B /* Roboto_Condensed-ExtraBoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FAE4340E2F38B12B00FBF86B /* Roboto_Condensed-ExtraBoldItalic.ttf */; };
+		FAE434532F38B12B00FBF86B /* Roboto-Light.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FAE4340F2F38B12B00FBF86B /* Roboto-Light.ttf */; };
+		FAE434542F38B12B00FBF86B /* Roboto-Light.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FAE4340F2F38B12B00FBF86B /* Roboto-Light.ttf */; };
+		FAE434552F38B12B00FBF86B /* Roboto-Light.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FAE4340F2F38B12B00FBF86B /* Roboto-Light.ttf */; };
+		FAE434562F38B12B00FBF86B /* Roboto_SemiCondensed-ThinItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FAE434102F38B12B00FBF86B /* Roboto_SemiCondensed-ThinItalic.ttf */; };
+		FAE434572F38B12B00FBF86B /* Roboto_SemiCondensed-ThinItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FAE434102F38B12B00FBF86B /* Roboto_SemiCondensed-ThinItalic.ttf */; };
+		FAE434582F38B12B00FBF86B /* Roboto_SemiCondensed-ThinItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FAE434102F38B12B00FBF86B /* Roboto_SemiCondensed-ThinItalic.ttf */; };
+		FAE434592F38B12B00FBF86B /* Roboto_SemiCondensed-ExtraLight.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FAE434112F38B12B00FBF86B /* Roboto_SemiCondensed-ExtraLight.ttf */; };
+		FAE4345A2F38B12B00FBF86B /* Roboto_SemiCondensed-ExtraLight.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FAE434112F38B12B00FBF86B /* Roboto_SemiCondensed-ExtraLight.ttf */; };
+		FAE4345B2F38B12B00FBF86B /* Roboto_SemiCondensed-ExtraLight.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FAE434112F38B12B00FBF86B /* Roboto_SemiCondensed-ExtraLight.ttf */; };
+		FAE4345C2F38B12B00FBF86B /* Roboto_Condensed-Black.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FAE434122F38B12B00FBF86B /* Roboto_Condensed-Black.ttf */; };
+		FAE4345D2F38B12B00FBF86B /* Roboto_Condensed-Black.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FAE434122F38B12B00FBF86B /* Roboto_Condensed-Black.ttf */; };
+		FAE4345E2F38B12B00FBF86B /* Roboto_Condensed-Black.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FAE434122F38B12B00FBF86B /* Roboto_Condensed-Black.ttf */; };
+		FAE4345F2F38B12B00FBF86B /* Roboto_SemiCondensed-SemiBoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FAE434132F38B12B00FBF86B /* Roboto_SemiCondensed-SemiBoldItalic.ttf */; };
+		FAE434602F38B12B00FBF86B /* Roboto_SemiCondensed-SemiBoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FAE434132F38B12B00FBF86B /* Roboto_SemiCondensed-SemiBoldItalic.ttf */; };
+		FAE434612F38B12B00FBF86B /* Roboto_SemiCondensed-SemiBoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FAE434132F38B12B00FBF86B /* Roboto_SemiCondensed-SemiBoldItalic.ttf */; };
+		FAE434622F38B12B00FBF86B /* Roboto_SemiCondensed-SemiBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FAE434142F38B12B00FBF86B /* Roboto_SemiCondensed-SemiBold.ttf */; };
+		FAE434632F38B12C00FBF86B /* Roboto_SemiCondensed-SemiBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FAE434142F38B12B00FBF86B /* Roboto_SemiCondensed-SemiBold.ttf */; };
+		FAE434642F38B12C00FBF86B /* Roboto_SemiCondensed-SemiBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FAE434142F38B12B00FBF86B /* Roboto_SemiCondensed-SemiBold.ttf */; };
+		FAE434652F38B12C00FBF86B /* Roboto_SemiCondensed-ExtraBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FAE434152F38B12B00FBF86B /* Roboto_SemiCondensed-ExtraBold.ttf */; };
+		FAE434662F38B12C00FBF86B /* Roboto_SemiCondensed-ExtraBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FAE434152F38B12B00FBF86B /* Roboto_SemiCondensed-ExtraBold.ttf */; };
+		FAE434672F38B12C00FBF86B /* Roboto_SemiCondensed-ExtraBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FAE434152F38B12B00FBF86B /* Roboto_SemiCondensed-ExtraBold.ttf */; };
+		FAE434682F38B12C00FBF86B /* Roboto_SemiCondensed-BlackItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FAE434162F38B12B00FBF86B /* Roboto_SemiCondensed-BlackItalic.ttf */; };
+		FAE434692F38B12C00FBF86B /* Roboto_SemiCondensed-BlackItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FAE434162F38B12B00FBF86B /* Roboto_SemiCondensed-BlackItalic.ttf */; };
+		FAE4346A2F38B12C00FBF86B /* Roboto_SemiCondensed-BlackItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FAE434162F38B12B00FBF86B /* Roboto_SemiCondensed-BlackItalic.ttf */; };
+		FAE4346B2F38B12C00FBF86B /* Roboto-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FAE434172F38B12B00FBF86B /* Roboto-Regular.ttf */; };
+		FAE4346C2F38B12C00FBF86B /* Roboto-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FAE434172F38B12B00FBF86B /* Roboto-Regular.ttf */; };
+		FAE4346D2F38B12C00FBF86B /* Roboto-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FAE434172F38B12B00FBF86B /* Roboto-Regular.ttf */; };
+		FAE4346E2F38B12C00FBF86B /* Roboto_Condensed-Italic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FAE434182F38B12B00FBF86B /* Roboto_Condensed-Italic.ttf */; };
+		FAE4346F2F38B12C00FBF86B /* Roboto_Condensed-Italic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FAE434182F38B12B00FBF86B /* Roboto_Condensed-Italic.ttf */; };
+		FAE434702F38B12C00FBF86B /* Roboto_Condensed-Italic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FAE434182F38B12B00FBF86B /* Roboto_Condensed-Italic.ttf */; };
+		FAE434712F38B12C00FBF86B /* Roboto_Condensed-SemiBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FAE434192F38B12B00FBF86B /* Roboto_Condensed-SemiBold.ttf */; };
+		FAE434722F38B12C00FBF86B /* Roboto_Condensed-SemiBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FAE434192F38B12B00FBF86B /* Roboto_Condensed-SemiBold.ttf */; };
+		FAE434732F38B12C00FBF86B /* Roboto_Condensed-SemiBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FAE434192F38B12B00FBF86B /* Roboto_Condensed-SemiBold.ttf */; };
+		FAE434742F38B12C00FBF86B /* Roboto-MediumItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FAE4341A2F38B12B00FBF86B /* Roboto-MediumItalic.ttf */; };
+		FAE434752F38B12C00FBF86B /* Roboto-MediumItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FAE4341A2F38B12B00FBF86B /* Roboto-MediumItalic.ttf */; };
+		FAE434762F38B12C00FBF86B /* Roboto-MediumItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FAE4341A2F38B12B00FBF86B /* Roboto-MediumItalic.ttf */; };
+		FAE434772F38B12C00FBF86B /* Roboto_SemiCondensed-Medium.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FAE4341B2F38B12B00FBF86B /* Roboto_SemiCondensed-Medium.ttf */; };
+		FAE434782F38B12C00FBF86B /* Roboto_SemiCondensed-Medium.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FAE4341B2F38B12B00FBF86B /* Roboto_SemiCondensed-Medium.ttf */; };
+		FAE434792F38B12C00FBF86B /* Roboto_SemiCondensed-Medium.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FAE4341B2F38B12B00FBF86B /* Roboto_SemiCondensed-Medium.ttf */; };
+		FAE4347A2F38B12C00FBF86B /* Roboto_SemiCondensed-Bold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FAE4341C2F38B12B00FBF86B /* Roboto_SemiCondensed-Bold.ttf */; };
+		FAE4347B2F38B12C00FBF86B /* Roboto_SemiCondensed-Bold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FAE4341C2F38B12B00FBF86B /* Roboto_SemiCondensed-Bold.ttf */; };
+		FAE4347C2F38B12C00FBF86B /* Roboto_SemiCondensed-Bold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FAE4341C2F38B12B00FBF86B /* Roboto_SemiCondensed-Bold.ttf */; };
+		FAE4347D2F38B12C00FBF86B /* Roboto_SemiCondensed-LightItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FAE4341D2F38B12B00FBF86B /* Roboto_SemiCondensed-LightItalic.ttf */; };
+		FAE4347E2F38B12C00FBF86B /* Roboto_SemiCondensed-LightItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FAE4341D2F38B12B00FBF86B /* Roboto_SemiCondensed-LightItalic.ttf */; };
+		FAE4347F2F38B12C00FBF86B /* Roboto_SemiCondensed-LightItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FAE4341D2F38B12B00FBF86B /* Roboto_SemiCondensed-LightItalic.ttf */; };
+		FAE434802F38B12C00FBF86B /* Roboto-ExtraBoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FAE4341E2F38B12B00FBF86B /* Roboto-ExtraBoldItalic.ttf */; };
+		FAE434812F38B12C00FBF86B /* Roboto-ExtraBoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FAE4341E2F38B12B00FBF86B /* Roboto-ExtraBoldItalic.ttf */; };
+		FAE434822F38B12C00FBF86B /* Roboto-ExtraBoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FAE4341E2F38B12B00FBF86B /* Roboto-ExtraBoldItalic.ttf */; };
+		FAE434832F38B12C00FBF86B /* Roboto_SemiCondensed-Thin.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FAE4341F2F38B12B00FBF86B /* Roboto_SemiCondensed-Thin.ttf */; };
+		FAE434842F38B12C00FBF86B /* Roboto_SemiCondensed-Thin.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FAE4341F2F38B12B00FBF86B /* Roboto_SemiCondensed-Thin.ttf */; };
+		FAE434852F38B12C00FBF86B /* Roboto_SemiCondensed-Thin.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FAE4341F2F38B12B00FBF86B /* Roboto_SemiCondensed-Thin.ttf */; };
+		FAE434862F38B12C00FBF86B /* Roboto-SemiBoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FAE434202F38B12B00FBF86B /* Roboto-SemiBoldItalic.ttf */; };
+		FAE434872F38B12C00FBF86B /* Roboto-SemiBoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FAE434202F38B12B00FBF86B /* Roboto-SemiBoldItalic.ttf */; };
+		FAE434882F38B12C00FBF86B /* Roboto-SemiBoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FAE434202F38B12B00FBF86B /* Roboto-SemiBoldItalic.ttf */; };
+		FAE434892F38B12C00FBF86B /* Roboto_SemiCondensed-Black.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FAE434212F38B12B00FBF86B /* Roboto_SemiCondensed-Black.ttf */; };
+		FAE4348A2F38B12C00FBF86B /* Roboto_SemiCondensed-Black.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FAE434212F38B12B00FBF86B /* Roboto_SemiCondensed-Black.ttf */; };
+		FAE4348B2F38B12C00FBF86B /* Roboto_SemiCondensed-Black.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FAE434212F38B12B00FBF86B /* Roboto_SemiCondensed-Black.ttf */; };
+		FAE4348C2F38B12C00FBF86B /* Roboto_SemiCondensed-ExtraBoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FAE434222F38B12B00FBF86B /* Roboto_SemiCondensed-ExtraBoldItalic.ttf */; };
+		FAE4348D2F38B12C00FBF86B /* Roboto_SemiCondensed-ExtraBoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FAE434222F38B12B00FBF86B /* Roboto_SemiCondensed-ExtraBoldItalic.ttf */; };
+		FAE4348E2F38B12C00FBF86B /* Roboto_SemiCondensed-ExtraBoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FAE434222F38B12B00FBF86B /* Roboto_SemiCondensed-ExtraBoldItalic.ttf */; };
+		FAE4348F2F38B12C00FBF86B /* Roboto_SemiCondensed-Light.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FAE434232F38B12B00FBF86B /* Roboto_SemiCondensed-Light.ttf */; };
+		FAE434902F38B12C00FBF86B /* Roboto_SemiCondensed-Light.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FAE434232F38B12B00FBF86B /* Roboto_SemiCondensed-Light.ttf */; };
+		FAE434912F38B12C00FBF86B /* Roboto_SemiCondensed-Light.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FAE434232F38B12B00FBF86B /* Roboto_SemiCondensed-Light.ttf */; };
+		FAE434922F38B12C00FBF86B /* Roboto_SemiCondensed-MediumItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FAE434242F38B12B00FBF86B /* Roboto_SemiCondensed-MediumItalic.ttf */; };
+		FAE434932F38B12C00FBF86B /* Roboto_SemiCondensed-MediumItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FAE434242F38B12B00FBF86B /* Roboto_SemiCondensed-MediumItalic.ttf */; };
+		FAE434942F38B12C00FBF86B /* Roboto_SemiCondensed-MediumItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FAE434242F38B12B00FBF86B /* Roboto_SemiCondensed-MediumItalic.ttf */; };
+		FAE434952F38B12C00FBF86B /* Roboto-ExtraLightItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FAE434252F38B12B00FBF86B /* Roboto-ExtraLightItalic.ttf */; };
+		FAE434962F38B12C00FBF86B /* Roboto-ExtraLightItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FAE434252F38B12B00FBF86B /* Roboto-ExtraLightItalic.ttf */; };
+		FAE434972F38B12C00FBF86B /* Roboto-ExtraLightItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FAE434252F38B12B00FBF86B /* Roboto-ExtraLightItalic.ttf */; };
+		FAE434982F38B12C00FBF86B /* Roboto_Condensed-ExtraBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FAE434262F38B12B00FBF86B /* Roboto_Condensed-ExtraBold.ttf */; };
+		FAE434992F38B12C00FBF86B /* Roboto_Condensed-ExtraBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FAE434262F38B12B00FBF86B /* Roboto_Condensed-ExtraBold.ttf */; };
+		FAE4349A2F38B12C00FBF86B /* Roboto_Condensed-ExtraBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FAE434262F38B12B00FBF86B /* Roboto_Condensed-ExtraBold.ttf */; };
+		FAE4349B2F38B12C00FBF86B /* Roboto_Condensed-BlackItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FAE434272F38B12B00FBF86B /* Roboto_Condensed-BlackItalic.ttf */; };
+		FAE4349C2F38B12C00FBF86B /* Roboto_Condensed-BlackItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FAE434272F38B12B00FBF86B /* Roboto_Condensed-BlackItalic.ttf */; };
+		FAE4349D2F38B12C00FBF86B /* Roboto_Condensed-BlackItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FAE434272F38B12B00FBF86B /* Roboto_Condensed-BlackItalic.ttf */; };
+		FAE4349E2F38B12C00FBF86B /* Roboto_Condensed-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FAE434282F38B12B00FBF86B /* Roboto_Condensed-Regular.ttf */; };
+		FAE4349F2F38B12C00FBF86B /* Roboto_Condensed-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FAE434282F38B12B00FBF86B /* Roboto_Condensed-Regular.ttf */; };
+		FAE434A02F38B12C00FBF86B /* Roboto_Condensed-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FAE434282F38B12B00FBF86B /* Roboto_Condensed-Regular.ttf */; };
+		FAE434A12F38B12C00FBF86B /* Roboto_Condensed-Bold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FAE434292F38B12B00FBF86B /* Roboto_Condensed-Bold.ttf */; };
+		FAE434A22F38B12C00FBF86B /* Roboto_Condensed-Bold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FAE434292F38B12B00FBF86B /* Roboto_Condensed-Bold.ttf */; };
+		FAE434A32F38B12C00FBF86B /* Roboto_Condensed-Bold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FAE434292F38B12B00FBF86B /* Roboto_Condensed-Bold.ttf */; };
+		FAE434A42F38B12C00FBF86B /* Roboto_Condensed-Medium.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FAE4342A2F38B12B00FBF86B /* Roboto_Condensed-Medium.ttf */; };
+		FAE434A52F38B12C00FBF86B /* Roboto_Condensed-Medium.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FAE4342A2F38B12B00FBF86B /* Roboto_Condensed-Medium.ttf */; };
+		FAE434A62F38B12C00FBF86B /* Roboto_Condensed-Medium.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FAE4342A2F38B12B00FBF86B /* Roboto_Condensed-Medium.ttf */; };
+		FAE434A72F38B12C00FBF86B /* Roboto_SemiCondensed-Italic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FAE4342B2F38B12B00FBF86B /* Roboto_SemiCondensed-Italic.ttf */; };
+		FAE434A82F38B12C00FBF86B /* Roboto_SemiCondensed-Italic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FAE4342B2F38B12B00FBF86B /* Roboto_SemiCondensed-Italic.ttf */; };
+		FAE434A92F38B12C00FBF86B /* Roboto_SemiCondensed-Italic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FAE4342B2F38B12B00FBF86B /* Roboto_SemiCondensed-Italic.ttf */; };
+		FAE434AA2F38B12C00FBF86B /* Roboto_Condensed-BoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FAE4342C2F38B12B00FBF86B /* Roboto_Condensed-BoldItalic.ttf */; };
+		FAE434AB2F38B12C00FBF86B /* Roboto_Condensed-BoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FAE4342C2F38B12B00FBF86B /* Roboto_Condensed-BoldItalic.ttf */; };
+		FAE434AC2F38B12C00FBF86B /* Roboto_Condensed-BoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FAE4342C2F38B12B00FBF86B /* Roboto_Condensed-BoldItalic.ttf */; };
+		FAE434AD2F38B12C00FBF86B /* Roboto-ExtraLight.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FAE4342D2F38B12B00FBF86B /* Roboto-ExtraLight.ttf */; };
+		FAE434AE2F38B12C00FBF86B /* Roboto-ExtraLight.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FAE4342D2F38B12B00FBF86B /* Roboto-ExtraLight.ttf */; };
+		FAE434AF2F38B12C00FBF86B /* Roboto-ExtraLight.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FAE4342D2F38B12B00FBF86B /* Roboto-ExtraLight.ttf */; };
+		FAE434B02F38B12C00FBF86B /* Roboto-ThinItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FAE4342E2F38B12B00FBF86B /* Roboto-ThinItalic.ttf */; };
+		FAE434B12F38B12C00FBF86B /* Roboto-ThinItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FAE4342E2F38B12B00FBF86B /* Roboto-ThinItalic.ttf */; };
+		FAE434B22F38B12C00FBF86B /* Roboto-ThinItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FAE4342E2F38B12B00FBF86B /* Roboto-ThinItalic.ttf */; };
+		FAE434B32F38B12C00FBF86B /* Roboto_Condensed-SemiBoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FAE4342F2F38B12B00FBF86B /* Roboto_Condensed-SemiBoldItalic.ttf */; };
+		FAE434B42F38B12C00FBF86B /* Roboto_Condensed-SemiBoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FAE4342F2F38B12B00FBF86B /* Roboto_Condensed-SemiBoldItalic.ttf */; };
+		FAE434B52F38B12C00FBF86B /* Roboto_Condensed-SemiBoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FAE4342F2F38B12B00FBF86B /* Roboto_Condensed-SemiBoldItalic.ttf */; };
+		FAE434B62F38B12C00FBF86B /* Roboto_Condensed-Thin.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FAE434302F38B12B00FBF86B /* Roboto_Condensed-Thin.ttf */; };
+		FAE434B72F38B12C00FBF86B /* Roboto_Condensed-Thin.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FAE434302F38B12B00FBF86B /* Roboto_Condensed-Thin.ttf */; };
+		FAE434B82F38B12C00FBF86B /* Roboto_Condensed-Thin.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FAE434302F38B12B00FBF86B /* Roboto_Condensed-Thin.ttf */; };
+		FAE434B92F38B12C00FBF86B /* Roboto-BoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FAE434312F38B12B00FBF86B /* Roboto-BoldItalic.ttf */; };
+		FAE434BA2F38B12C00FBF86B /* Roboto-BoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FAE434312F38B12B00FBF86B /* Roboto-BoldItalic.ttf */; };
+		FAE434BB2F38B12C00FBF86B /* Roboto-BoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FAE434312F38B12B00FBF86B /* Roboto-BoldItalic.ttf */; };
+		FAE434BC2F38B12C00FBF86B /* Roboto_Condensed-ExtraLight.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FAE434322F38B12B00FBF86B /* Roboto_Condensed-ExtraLight.ttf */; };
+		FAE434BD2F38B12C00FBF86B /* Roboto_Condensed-ExtraLight.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FAE434322F38B12B00FBF86B /* Roboto_Condensed-ExtraLight.ttf */; };
+		FAE434BE2F38B12C00FBF86B /* Roboto_Condensed-ExtraLight.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FAE434322F38B12B00FBF86B /* Roboto_Condensed-ExtraLight.ttf */; };
+		FAE434BF2F38B12C00FBF86B /* Roboto_Condensed-ThinItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FAE434332F38B12B00FBF86B /* Roboto_Condensed-ThinItalic.ttf */; };
+		FAE434C02F38B12C00FBF86B /* Roboto_Condensed-ThinItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FAE434332F38B12B00FBF86B /* Roboto_Condensed-ThinItalic.ttf */; };
+		FAE434C12F38B12C00FBF86B /* Roboto_Condensed-ThinItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FAE434332F38B12B00FBF86B /* Roboto_Condensed-ThinItalic.ttf */; };
+		FAE434C22F38B12C00FBF86B /* Roboto_Condensed-MediumItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FAE434342F38B12B00FBF86B /* Roboto_Condensed-MediumItalic.ttf */; };
+		FAE434C32F38B12C00FBF86B /* Roboto_Condensed-MediumItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FAE434342F38B12B00FBF86B /* Roboto_Condensed-MediumItalic.ttf */; };
+		FAE434C42F38B12C00FBF86B /* Roboto_Condensed-MediumItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FAE434342F38B12B00FBF86B /* Roboto_Condensed-MediumItalic.ttf */; };
+		FAE434C52F38B12C00FBF86B /* Roboto-ExtraBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FAE434352F38B12B00FBF86B /* Roboto-ExtraBold.ttf */; };
+		FAE434C62F38B12C00FBF86B /* Roboto-ExtraBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FAE434352F38B12B00FBF86B /* Roboto-ExtraBold.ttf */; };
+		FAE434C72F38B12C00FBF86B /* Roboto-ExtraBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FAE434352F38B12B00FBF86B /* Roboto-ExtraBold.ttf */; };
+		FAE434C82F38B12C00FBF86B /* Roboto-LightItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FAE434362F38B12B00FBF86B /* Roboto-LightItalic.ttf */; };
+		FAE434C92F38B12C00FBF86B /* Roboto-LightItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FAE434362F38B12B00FBF86B /* Roboto-LightItalic.ttf */; };
+		FAE434CA2F38B12C00FBF86B /* Roboto-LightItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FAE434362F38B12B00FBF86B /* Roboto-LightItalic.ttf */; };
+		FAE434CB2F38B12C00FBF86B /* Roboto_SemiCondensed-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FAE434372F38B12B00FBF86B /* Roboto_SemiCondensed-Regular.ttf */; };
+		FAE434CC2F38B12C00FBF86B /* Roboto_SemiCondensed-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FAE434372F38B12B00FBF86B /* Roboto_SemiCondensed-Regular.ttf */; };
+		FAE434CD2F38B12C00FBF86B /* Roboto_SemiCondensed-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FAE434372F38B12B00FBF86B /* Roboto_SemiCondensed-Regular.ttf */; };
+		FAE434CE2F38B12C00FBF86B /* Roboto-SemiBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FAE434382F38B12B00FBF86B /* Roboto-SemiBold.ttf */; };
+		FAE434CF2F38B12C00FBF86B /* Roboto-SemiBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FAE434382F38B12B00FBF86B /* Roboto-SemiBold.ttf */; };
+		FAE434D02F38B12C00FBF86B /* Roboto-SemiBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FAE434382F38B12B00FBF86B /* Roboto-SemiBold.ttf */; };
+		FAE434D12F38B12C00FBF86B /* Roboto-Italic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FAE434392F38B12B00FBF86B /* Roboto-Italic.ttf */; };
+		FAE434D22F38B12C00FBF86B /* Roboto-Italic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FAE434392F38B12B00FBF86B /* Roboto-Italic.ttf */; };
+		FAE434D32F38B12C00FBF86B /* Roboto-Italic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FAE434392F38B12B00FBF86B /* Roboto-Italic.ttf */; };
+		FAE434D42F38B12C00FBF86B /* Roboto-BlackItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FAE4343A2F38B12B00FBF86B /* Roboto-BlackItalic.ttf */; };
+		FAE434D52F38B12C00FBF86B /* Roboto-BlackItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FAE4343A2F38B12B00FBF86B /* Roboto-BlackItalic.ttf */; };
+		FAE434D62F38B12C00FBF86B /* Roboto-BlackItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FAE4343A2F38B12B00FBF86B /* Roboto-BlackItalic.ttf */; };
+		FAE434D72F38B12C00FBF86B /* Roboto-Bold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FAE4343B2F38B12B00FBF86B /* Roboto-Bold.ttf */; };
+		FAE434D82F38B12C00FBF86B /* Roboto-Bold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FAE4343B2F38B12B00FBF86B /* Roboto-Bold.ttf */; };
+		FAE434D92F38B12C00FBF86B /* Roboto-Bold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FAE4343B2F38B12B00FBF86B /* Roboto-Bold.ttf */; };
+		FAE434DA2F38B12C00FBF86B /* Roboto-Thin.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FAE4343C2F38B12B00FBF86B /* Roboto-Thin.ttf */; };
+		FAE434DB2F38B12C00FBF86B /* Roboto-Thin.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FAE4343C2F38B12B00FBF86B /* Roboto-Thin.ttf */; };
+		FAE434DC2F38B12C00FBF86B /* Roboto-Thin.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FAE4343C2F38B12B00FBF86B /* Roboto-Thin.ttf */; };
+		FAE434DD2F38B12C00FBF86B /* Roboto-Black.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FAE4343D2F38B12B00FBF86B /* Roboto-Black.ttf */; };
+		FAE434DE2F38B12C00FBF86B /* Roboto-Black.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FAE4343D2F38B12B00FBF86B /* Roboto-Black.ttf */; };
+		FAE434DF2F38B12C00FBF86B /* Roboto-Black.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FAE4343D2F38B12B00FBF86B /* Roboto-Black.ttf */; };
+		FAE434E02F38B12C00FBF86B /* Roboto_Condensed-LightItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FAE4343E2F38B12B00FBF86B /* Roboto_Condensed-LightItalic.ttf */; };
+		FAE434E12F38B12C00FBF86B /* Roboto_Condensed-LightItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FAE4343E2F38B12B00FBF86B /* Roboto_Condensed-LightItalic.ttf */; };
+		FAE434E22F38B12C00FBF86B /* Roboto_Condensed-LightItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FAE4343E2F38B12B00FBF86B /* Roboto_Condensed-LightItalic.ttf */; };
+		FAE434E32F38B12C00FBF86B /* Roboto_Condensed-Light.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FAE4343F2F38B12B00FBF86B /* Roboto_Condensed-Light.ttf */; };
+		FAE434E42F38B12C00FBF86B /* Roboto_Condensed-Light.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FAE4343F2F38B12B00FBF86B /* Roboto_Condensed-Light.ttf */; };
+		FAE434E52F38B12C00FBF86B /* Roboto_Condensed-Light.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FAE4343F2F38B12B00FBF86B /* Roboto_Condensed-Light.ttf */; };
+		FAE434E62F38B12C00FBF86B /* Roboto-Italic-VariableFont_wdth,wght.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FAE434402F38B12B00FBF86B /* Roboto-Italic-VariableFont_wdth,wght.ttf */; };
+		FAE434E72F38B12C00FBF86B /* Roboto-Italic-VariableFont_wdth,wght.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FAE434402F38B12B00FBF86B /* Roboto-Italic-VariableFont_wdth,wght.ttf */; };
+		FAE434E82F38B12C00FBF86B /* Roboto-Italic-VariableFont_wdth,wght.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FAE434402F38B12B00FBF86B /* Roboto-Italic-VariableFont_wdth,wght.ttf */; };
+		FAE434E92F38B12C00FBF86B /* OFL.txt in Resources */ = {isa = PBXBuildFile; fileRef = FAE434412F38B12B00FBF86B /* OFL.txt */; };
+		FAE434EA2F38B12C00FBF86B /* OFL.txt in Resources */ = {isa = PBXBuildFile; fileRef = FAE434412F38B12B00FBF86B /* OFL.txt */; };
+		FAE434EB2F38B12C00FBF86B /* OFL.txt in Resources */ = {isa = PBXBuildFile; fileRef = FAE434412F38B12B00FBF86B /* OFL.txt */; };
+		FAE434EC2F38B12C00FBF86B /* README.txt in Resources */ = {isa = PBXBuildFile; fileRef = FAE434422F38B12B00FBF86B /* README.txt */; };
+		FAE434ED2F38B12C00FBF86B /* README.txt in Resources */ = {isa = PBXBuildFile; fileRef = FAE434422F38B12B00FBF86B /* README.txt */; };
+		FAE434EE2F38B12C00FBF86B /* README.txt in Resources */ = {isa = PBXBuildFile; fileRef = FAE434422F38B12B00FBF86B /* README.txt */; };
+		FAE434EF2F38B12C00FBF86B /* Roboto-VariableFont_wdth,wght.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FAE434432F38B12B00FBF86B /* Roboto-VariableFont_wdth,wght.ttf */; };
+		FAE434F02F38B12C00FBF86B /* Roboto-VariableFont_wdth,wght.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FAE434432F38B12B00FBF86B /* Roboto-VariableFont_wdth,wght.ttf */; };
+		FAE434F12F38B12C00FBF86B /* Roboto-VariableFont_wdth,wght.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FAE434432F38B12B00FBF86B /* Roboto-VariableFont_wdth,wght.ttf */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		FA6E02BF2F3888D10050E896 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = FA6E02A62F3888CD0050E896 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = FA6E02AD2F3888CD0050E896;
+			remoteInfo = "money-exchanger";
+		};
+		FA6E02C92F3888D10050E896 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = FA6E02A62F3888CD0050E896 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = FA6E02AD2F3888CD0050E896;
+			remoteInfo = "money-exchanger";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		FA41076E2F3CE1BF00B6B60A /* Fetcher.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Fetcher.swift; sourceTree = "<group>"; };
+		FA4107722F3CEBF500B6B60A /* EurRatesJsonMapper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EurRatesJsonMapper.swift; sourceTree = "<group>"; };
+		FA4765BC2F39E25000578D90 /* CommonTypes.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CommonTypes.swift; sourceTree = "<group>"; };
+		FA5986D52F3DB7B1006F21BE /* EurRatesXmlMapper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EurRatesXmlMapper.swift; sourceTree = "<group>"; };
+		FA6E02AE2F3888CD0050E896 /* money-exchanger.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "money-exchanger.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		FA6E02B12F3888CD0050E896 /* money_exchangerApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = money_exchangerApp.swift; sourceTree = "<group>"; };
+		FA6E02B52F3888D00050E896 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		FA6E02B82F3888D00050E896 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		FA6E02BE2F3888D10050E896 /* money-exchangerTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "money-exchangerTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		FA6E02C22F3888D10050E896 /* money_exchangerTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = money_exchangerTests.swift; sourceTree = "<group>"; };
+		FA6E02C82F3888D10050E896 /* money-exchangerUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "money-exchangerUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		FA6E02CC2F3888D10050E896 /* money_exchangerUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = money_exchangerUITests.swift; sourceTree = "<group>"; };
+		FA6E02CE2F3888D10050E896 /* money_exchangerUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = money_exchangerUITestsLaunchTests.swift; sourceTree = "<group>"; };
+		FAB8C4C32F3C5CCD00ED6920 /* Country.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Country.swift; sourceTree = "<group>"; };
+		FAB8C4CA2F3C5EF800ED6920 /* Currency.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Currency.swift; sourceTree = "<group>"; };
+		FAB8C4CE2F3C5FE700ED6920 /* CountriesStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CountriesStore.swift; sourceTree = "<group>"; };
+		FABCA9552F3B37D6005A163B /* MainViewObserver.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainViewObserver.swift; sourceTree = "<group>"; };
+		FACBCEDA2F3E3606004754F5 /* CurrenciesStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CurrenciesStore.swift; sourceTree = "<group>"; };
+		FAE434042F38B0D700FBF86B /* MainView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainView.swift; sourceTree = "<group>"; };
+		FAE4340A2F38B12B00FBF86B /* Roboto-Medium.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Roboto-Medium.ttf"; sourceTree = "<group>"; };
+		FAE4340B2F38B12B00FBF86B /* Roboto_SemiCondensed-ExtraLightItalic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Roboto_SemiCondensed-ExtraLightItalic.ttf"; sourceTree = "<group>"; };
+		FAE4340C2F38B12B00FBF86B /* Roboto_Condensed-ExtraLightItalic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Roboto_Condensed-ExtraLightItalic.ttf"; sourceTree = "<group>"; };
+		FAE4340D2F38B12B00FBF86B /* Roboto_SemiCondensed-BoldItalic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Roboto_SemiCondensed-BoldItalic.ttf"; sourceTree = "<group>"; };
+		FAE4340E2F38B12B00FBF86B /* Roboto_Condensed-ExtraBoldItalic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Roboto_Condensed-ExtraBoldItalic.ttf"; sourceTree = "<group>"; };
+		FAE4340F2F38B12B00FBF86B /* Roboto-Light.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Roboto-Light.ttf"; sourceTree = "<group>"; };
+		FAE434102F38B12B00FBF86B /* Roboto_SemiCondensed-ThinItalic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Roboto_SemiCondensed-ThinItalic.ttf"; sourceTree = "<group>"; };
+		FAE434112F38B12B00FBF86B /* Roboto_SemiCondensed-ExtraLight.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Roboto_SemiCondensed-ExtraLight.ttf"; sourceTree = "<group>"; };
+		FAE434122F38B12B00FBF86B /* Roboto_Condensed-Black.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Roboto_Condensed-Black.ttf"; sourceTree = "<group>"; };
+		FAE434132F38B12B00FBF86B /* Roboto_SemiCondensed-SemiBoldItalic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Roboto_SemiCondensed-SemiBoldItalic.ttf"; sourceTree = "<group>"; };
+		FAE434142F38B12B00FBF86B /* Roboto_SemiCondensed-SemiBold.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Roboto_SemiCondensed-SemiBold.ttf"; sourceTree = "<group>"; };
+		FAE434152F38B12B00FBF86B /* Roboto_SemiCondensed-ExtraBold.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Roboto_SemiCondensed-ExtraBold.ttf"; sourceTree = "<group>"; };
+		FAE434162F38B12B00FBF86B /* Roboto_SemiCondensed-BlackItalic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Roboto_SemiCondensed-BlackItalic.ttf"; sourceTree = "<group>"; };
+		FAE434172F38B12B00FBF86B /* Roboto-Regular.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Roboto-Regular.ttf"; sourceTree = "<group>"; };
+		FAE434182F38B12B00FBF86B /* Roboto_Condensed-Italic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Roboto_Condensed-Italic.ttf"; sourceTree = "<group>"; };
+		FAE434192F38B12B00FBF86B /* Roboto_Condensed-SemiBold.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Roboto_Condensed-SemiBold.ttf"; sourceTree = "<group>"; };
+		FAE4341A2F38B12B00FBF86B /* Roboto-MediumItalic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Roboto-MediumItalic.ttf"; sourceTree = "<group>"; };
+		FAE4341B2F38B12B00FBF86B /* Roboto_SemiCondensed-Medium.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Roboto_SemiCondensed-Medium.ttf"; sourceTree = "<group>"; };
+		FAE4341C2F38B12B00FBF86B /* Roboto_SemiCondensed-Bold.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Roboto_SemiCondensed-Bold.ttf"; sourceTree = "<group>"; };
+		FAE4341D2F38B12B00FBF86B /* Roboto_SemiCondensed-LightItalic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Roboto_SemiCondensed-LightItalic.ttf"; sourceTree = "<group>"; };
+		FAE4341E2F38B12B00FBF86B /* Roboto-ExtraBoldItalic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Roboto-ExtraBoldItalic.ttf"; sourceTree = "<group>"; };
+		FAE4341F2F38B12B00FBF86B /* Roboto_SemiCondensed-Thin.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Roboto_SemiCondensed-Thin.ttf"; sourceTree = "<group>"; };
+		FAE434202F38B12B00FBF86B /* Roboto-SemiBoldItalic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Roboto-SemiBoldItalic.ttf"; sourceTree = "<group>"; };
+		FAE434212F38B12B00FBF86B /* Roboto_SemiCondensed-Black.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Roboto_SemiCondensed-Black.ttf"; sourceTree = "<group>"; };
+		FAE434222F38B12B00FBF86B /* Roboto_SemiCondensed-ExtraBoldItalic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Roboto_SemiCondensed-ExtraBoldItalic.ttf"; sourceTree = "<group>"; };
+		FAE434232F38B12B00FBF86B /* Roboto_SemiCondensed-Light.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Roboto_SemiCondensed-Light.ttf"; sourceTree = "<group>"; };
+		FAE434242F38B12B00FBF86B /* Roboto_SemiCondensed-MediumItalic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Roboto_SemiCondensed-MediumItalic.ttf"; sourceTree = "<group>"; };
+		FAE434252F38B12B00FBF86B /* Roboto-ExtraLightItalic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Roboto-ExtraLightItalic.ttf"; sourceTree = "<group>"; };
+		FAE434262F38B12B00FBF86B /* Roboto_Condensed-ExtraBold.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Roboto_Condensed-ExtraBold.ttf"; sourceTree = "<group>"; };
+		FAE434272F38B12B00FBF86B /* Roboto_Condensed-BlackItalic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Roboto_Condensed-BlackItalic.ttf"; sourceTree = "<group>"; };
+		FAE434282F38B12B00FBF86B /* Roboto_Condensed-Regular.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Roboto_Condensed-Regular.ttf"; sourceTree = "<group>"; };
+		FAE434292F38B12B00FBF86B /* Roboto_Condensed-Bold.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Roboto_Condensed-Bold.ttf"; sourceTree = "<group>"; };
+		FAE4342A2F38B12B00FBF86B /* Roboto_Condensed-Medium.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Roboto_Condensed-Medium.ttf"; sourceTree = "<group>"; };
+		FAE4342B2F38B12B00FBF86B /* Roboto_SemiCondensed-Italic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Roboto_SemiCondensed-Italic.ttf"; sourceTree = "<group>"; };
+		FAE4342C2F38B12B00FBF86B /* Roboto_Condensed-BoldItalic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Roboto_Condensed-BoldItalic.ttf"; sourceTree = "<group>"; };
+		FAE4342D2F38B12B00FBF86B /* Roboto-ExtraLight.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Roboto-ExtraLight.ttf"; sourceTree = "<group>"; };
+		FAE4342E2F38B12B00FBF86B /* Roboto-ThinItalic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Roboto-ThinItalic.ttf"; sourceTree = "<group>"; };
+		FAE4342F2F38B12B00FBF86B /* Roboto_Condensed-SemiBoldItalic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Roboto_Condensed-SemiBoldItalic.ttf"; sourceTree = "<group>"; };
+		FAE434302F38B12B00FBF86B /* Roboto_Condensed-Thin.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Roboto_Condensed-Thin.ttf"; sourceTree = "<group>"; };
+		FAE434312F38B12B00FBF86B /* Roboto-BoldItalic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Roboto-BoldItalic.ttf"; sourceTree = "<group>"; };
+		FAE434322F38B12B00FBF86B /* Roboto_Condensed-ExtraLight.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Roboto_Condensed-ExtraLight.ttf"; sourceTree = "<group>"; };
+		FAE434332F38B12B00FBF86B /* Roboto_Condensed-ThinItalic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Roboto_Condensed-ThinItalic.ttf"; sourceTree = "<group>"; };
+		FAE434342F38B12B00FBF86B /* Roboto_Condensed-MediumItalic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Roboto_Condensed-MediumItalic.ttf"; sourceTree = "<group>"; };
+		FAE434352F38B12B00FBF86B /* Roboto-ExtraBold.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Roboto-ExtraBold.ttf"; sourceTree = "<group>"; };
+		FAE434362F38B12B00FBF86B /* Roboto-LightItalic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Roboto-LightItalic.ttf"; sourceTree = "<group>"; };
+		FAE434372F38B12B00FBF86B /* Roboto_SemiCondensed-Regular.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Roboto_SemiCondensed-Regular.ttf"; sourceTree = "<group>"; };
+		FAE434382F38B12B00FBF86B /* Roboto-SemiBold.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Roboto-SemiBold.ttf"; sourceTree = "<group>"; };
+		FAE434392F38B12B00FBF86B /* Roboto-Italic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Roboto-Italic.ttf"; sourceTree = "<group>"; };
+		FAE4343A2F38B12B00FBF86B /* Roboto-BlackItalic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Roboto-BlackItalic.ttf"; sourceTree = "<group>"; };
+		FAE4343B2F38B12B00FBF86B /* Roboto-Bold.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Roboto-Bold.ttf"; sourceTree = "<group>"; };
+		FAE4343C2F38B12B00FBF86B /* Roboto-Thin.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Roboto-Thin.ttf"; sourceTree = "<group>"; };
+		FAE4343D2F38B12B00FBF86B /* Roboto-Black.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Roboto-Black.ttf"; sourceTree = "<group>"; };
+		FAE4343E2F38B12B00FBF86B /* Roboto_Condensed-LightItalic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Roboto_Condensed-LightItalic.ttf"; sourceTree = "<group>"; };
+		FAE4343F2F38B12B00FBF86B /* Roboto_Condensed-Light.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Roboto_Condensed-Light.ttf"; sourceTree = "<group>"; };
+		FAE434402F38B12B00FBF86B /* Roboto-Italic-VariableFont_wdth,wght.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Roboto-Italic-VariableFont_wdth,wght.ttf"; sourceTree = "<group>"; };
+		FAE434412F38B12B00FBF86B /* OFL.txt */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = OFL.txt; sourceTree = "<group>"; };
+		FAE434422F38B12B00FBF86B /* README.txt */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = README.txt; sourceTree = "<group>"; };
+		FAE434432F38B12B00FBF86B /* Roboto-VariableFont_wdth,wght.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Roboto-VariableFont_wdth,wght.ttf"; sourceTree = "<group>"; };
+		FAE434F22F38B13C00FBF86B /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		FA6E02AB2F3888CD0050E896 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FACE9CEF2F45E9EF00A964A7 /* AlertToast in Frameworks */,
+				FACBCED92F3E3242004754F5 /* AEXML in Frameworks */,
+				FAB8C4C92F3C5D0D00ED6920 /* ObjectMapper in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FA6E02BB2F3888D10050E896 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FA6E02C52F3888D10050E896 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		FA6E02A52F3888CD0050E896 = {
+			isa = PBXGroup;
+			children = (
+				FA6E02B02F3888CD0050E896 /* money-exchanger */,
+				FA6E02C12F3888D10050E896 /* money-exchangerTests */,
+				FA6E02CB2F3888D10050E896 /* money-exchangerUITests */,
+				FA6E02AF2F3888CD0050E896 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		FA6E02AF2F3888CD0050E896 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				FA6E02AE2F3888CD0050E896 /* money-exchanger.app */,
+				FA6E02BE2F3888D10050E896 /* money-exchangerTests.xctest */,
+				FA6E02C82F3888D10050E896 /* money-exchangerUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		FA6E02B02F3888CD0050E896 /* money-exchanger */ = {
+			isa = PBXGroup;
+			children = (
+				FAE434F22F38B13C00FBF86B /* Info.plist */,
+				FA6E02B12F3888CD0050E896 /* money_exchangerApp.swift */,
+				FAE434022F38B0AE00FBF86B /* custom-assets */,
+				FAB8C4C22F3C5CA700ED6920 /* models */,
+				FAE434012F38B0A100FBF86B /* utils */,
+				FAE434002F38B09D00FBF86B /* views */,
+				FA6E02B52F3888D00050E896 /* Assets.xcassets */,
+				FA6E02B72F3888D00050E896 /* Preview Content */,
+			);
+			path = "money-exchanger";
+			sourceTree = "<group>";
+		};
+		FA6E02B72F3888D00050E896 /* Preview Content */ = {
+			isa = PBXGroup;
+			children = (
+				FA6E02B82F3888D00050E896 /* Preview Assets.xcassets */,
+			);
+			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		FA6E02C12F3888D10050E896 /* money-exchangerTests */ = {
+			isa = PBXGroup;
+			children = (
+				FA6E02C22F3888D10050E896 /* money_exchangerTests.swift */,
+			);
+			path = "money-exchangerTests";
+			sourceTree = "<group>";
+		};
+		FA6E02CB2F3888D10050E896 /* money-exchangerUITests */ = {
+			isa = PBXGroup;
+			children = (
+				FA6E02CC2F3888D10050E896 /* money_exchangerUITests.swift */,
+				FA6E02CE2F3888D10050E896 /* money_exchangerUITestsLaunchTests.swift */,
+			);
+			path = "money-exchangerUITests";
+			sourceTree = "<group>";
+		};
+		FAB8C4C22F3C5CA700ED6920 /* models */ = {
+			isa = PBXGroup;
+			children = (
+				FA4107722F3CEBF500B6B60A /* EurRatesJsonMapper.swift */,
+				FA5986D52F3DB7B1006F21BE /* EurRatesXmlMapper.swift */,
+				FAB8C4C32F3C5CCD00ED6920 /* Country.swift */,
+				FAB8C4CA2F3C5EF800ED6920 /* Currency.swift */,
+			);
+			path = models;
+			sourceTree = "<group>";
+		};
+		FAE434002F38B09D00FBF86B /* views */ = {
+			isa = PBXGroup;
+			children = (
+				FAE434042F38B0D700FBF86B /* MainView.swift */,
+			);
+			path = views;
+			sourceTree = "<group>";
+		};
+		FAE434012F38B0A100FBF86B /* utils */ = {
+			isa = PBXGroup;
+			children = (
+				FA4765BC2F39E25000578D90 /* CommonTypes.swift */,
+				FAB8C4CE2F3C5FE700ED6920 /* CountriesStore.swift */,
+				FACBCEDA2F3E3606004754F5 /* CurrenciesStore.swift */,
+				FA41076E2F3CE1BF00B6B60A /* Fetcher.swift */,
+				FABCA9552F3B37D6005A163B /* MainViewObserver.swift */,
+			);
+			path = utils;
+			sourceTree = "<group>";
+		};
+		FAE434022F38B0AE00FBF86B /* custom-assets */ = {
+			isa = PBXGroup;
+			children = (
+				FAE434032F38B0B300FBF86B /* fonts */,
+			);
+			path = "custom-assets";
+			sourceTree = "<group>";
+		};
+		FAE434032F38B0B300FBF86B /* fonts */ = {
+			isa = PBXGroup;
+			children = (
+				FAE434082F38B12B00FBF86B /* Roboto */,
+			);
+			path = fonts;
+			sourceTree = "<group>";
+		};
+		FAE434082F38B12B00FBF86B /* Roboto */ = {
+			isa = PBXGroup;
+			children = (
+				FAE434092F38B12B00FBF86B /* static */,
+				FAE434402F38B12B00FBF86B /* Roboto-Italic-VariableFont_wdth,wght.ttf */,
+				FAE434412F38B12B00FBF86B /* OFL.txt */,
+				FAE434422F38B12B00FBF86B /* README.txt */,
+				FAE434432F38B12B00FBF86B /* Roboto-VariableFont_wdth,wght.ttf */,
+			);
+			path = Roboto;
+			sourceTree = "<group>";
+		};
+		FAE434092F38B12B00FBF86B /* static */ = {
+			isa = PBXGroup;
+			children = (
+				FAE4340A2F38B12B00FBF86B /* Roboto-Medium.ttf */,
+				FAE4340B2F38B12B00FBF86B /* Roboto_SemiCondensed-ExtraLightItalic.ttf */,
+				FAE4340C2F38B12B00FBF86B /* Roboto_Condensed-ExtraLightItalic.ttf */,
+				FAE4340D2F38B12B00FBF86B /* Roboto_SemiCondensed-BoldItalic.ttf */,
+				FAE4340E2F38B12B00FBF86B /* Roboto_Condensed-ExtraBoldItalic.ttf */,
+				FAE4340F2F38B12B00FBF86B /* Roboto-Light.ttf */,
+				FAE434102F38B12B00FBF86B /* Roboto_SemiCondensed-ThinItalic.ttf */,
+				FAE434112F38B12B00FBF86B /* Roboto_SemiCondensed-ExtraLight.ttf */,
+				FAE434122F38B12B00FBF86B /* Roboto_Condensed-Black.ttf */,
+				FAE434132F38B12B00FBF86B /* Roboto_SemiCondensed-SemiBoldItalic.ttf */,
+				FAE434142F38B12B00FBF86B /* Roboto_SemiCondensed-SemiBold.ttf */,
+				FAE434152F38B12B00FBF86B /* Roboto_SemiCondensed-ExtraBold.ttf */,
+				FAE434162F38B12B00FBF86B /* Roboto_SemiCondensed-BlackItalic.ttf */,
+				FAE434172F38B12B00FBF86B /* Roboto-Regular.ttf */,
+				FAE434182F38B12B00FBF86B /* Roboto_Condensed-Italic.ttf */,
+				FAE434192F38B12B00FBF86B /* Roboto_Condensed-SemiBold.ttf */,
+				FAE4341A2F38B12B00FBF86B /* Roboto-MediumItalic.ttf */,
+				FAE4341B2F38B12B00FBF86B /* Roboto_SemiCondensed-Medium.ttf */,
+				FAE4341C2F38B12B00FBF86B /* Roboto_SemiCondensed-Bold.ttf */,
+				FAE4341D2F38B12B00FBF86B /* Roboto_SemiCondensed-LightItalic.ttf */,
+				FAE4341E2F38B12B00FBF86B /* Roboto-ExtraBoldItalic.ttf */,
+				FAE4341F2F38B12B00FBF86B /* Roboto_SemiCondensed-Thin.ttf */,
+				FAE434202F38B12B00FBF86B /* Roboto-SemiBoldItalic.ttf */,
+				FAE434212F38B12B00FBF86B /* Roboto_SemiCondensed-Black.ttf */,
+				FAE434222F38B12B00FBF86B /* Roboto_SemiCondensed-ExtraBoldItalic.ttf */,
+				FAE434232F38B12B00FBF86B /* Roboto_SemiCondensed-Light.ttf */,
+				FAE434242F38B12B00FBF86B /* Roboto_SemiCondensed-MediumItalic.ttf */,
+				FAE434252F38B12B00FBF86B /* Roboto-ExtraLightItalic.ttf */,
+				FAE434262F38B12B00FBF86B /* Roboto_Condensed-ExtraBold.ttf */,
+				FAE434272F38B12B00FBF86B /* Roboto_Condensed-BlackItalic.ttf */,
+				FAE434282F38B12B00FBF86B /* Roboto_Condensed-Regular.ttf */,
+				FAE434292F38B12B00FBF86B /* Roboto_Condensed-Bold.ttf */,
+				FAE4342A2F38B12B00FBF86B /* Roboto_Condensed-Medium.ttf */,
+				FAE4342B2F38B12B00FBF86B /* Roboto_SemiCondensed-Italic.ttf */,
+				FAE4342C2F38B12B00FBF86B /* Roboto_Condensed-BoldItalic.ttf */,
+				FAE4342D2F38B12B00FBF86B /* Roboto-ExtraLight.ttf */,
+				FAE4342E2F38B12B00FBF86B /* Roboto-ThinItalic.ttf */,
+				FAE4342F2F38B12B00FBF86B /* Roboto_Condensed-SemiBoldItalic.ttf */,
+				FAE434302F38B12B00FBF86B /* Roboto_Condensed-Thin.ttf */,
+				FAE434312F38B12B00FBF86B /* Roboto-BoldItalic.ttf */,
+				FAE434322F38B12B00FBF86B /* Roboto_Condensed-ExtraLight.ttf */,
+				FAE434332F38B12B00FBF86B /* Roboto_Condensed-ThinItalic.ttf */,
+				FAE434342F38B12B00FBF86B /* Roboto_Condensed-MediumItalic.ttf */,
+				FAE434352F38B12B00FBF86B /* Roboto-ExtraBold.ttf */,
+				FAE434362F38B12B00FBF86B /* Roboto-LightItalic.ttf */,
+				FAE434372F38B12B00FBF86B /* Roboto_SemiCondensed-Regular.ttf */,
+				FAE434382F38B12B00FBF86B /* Roboto-SemiBold.ttf */,
+				FAE434392F38B12B00FBF86B /* Roboto-Italic.ttf */,
+				FAE4343A2F38B12B00FBF86B /* Roboto-BlackItalic.ttf */,
+				FAE4343B2F38B12B00FBF86B /* Roboto-Bold.ttf */,
+				FAE4343C2F38B12B00FBF86B /* Roboto-Thin.ttf */,
+				FAE4343D2F38B12B00FBF86B /* Roboto-Black.ttf */,
+				FAE4343E2F38B12B00FBF86B /* Roboto_Condensed-LightItalic.ttf */,
+				FAE4343F2F38B12B00FBF86B /* Roboto_Condensed-Light.ttf */,
+			);
+			path = static;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		FA6E02AD2F3888CD0050E896 /* money-exchanger */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = FA6E02D22F3888D10050E896 /* Build configuration list for PBXNativeTarget "money-exchanger" */;
+			buildPhases = (
+				FA6E02AA2F3888CD0050E896 /* Sources */,
+				FA6E02AB2F3888CD0050E896 /* Frameworks */,
+				FA6E02AC2F3888CD0050E896 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "money-exchanger";
+			packageProductDependencies = (
+				FAB8C4C82F3C5D0D00ED6920 /* ObjectMapper */,
+				FACBCED82F3E3242004754F5 /* AEXML */,
+				FACE9CEE2F45E9EF00A964A7 /* AlertToast */,
+			);
+			productName = "money-exchanger";
+			productReference = FA6E02AE2F3888CD0050E896 /* money-exchanger.app */;
+			productType = "com.apple.product-type.application";
+		};
+		FA6E02BD2F3888D10050E896 /* money-exchangerTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = FA6E02D52F3888D10050E896 /* Build configuration list for PBXNativeTarget "money-exchangerTests" */;
+			buildPhases = (
+				FA6E02BA2F3888D10050E896 /* Sources */,
+				FA6E02BB2F3888D10050E896 /* Frameworks */,
+				FA6E02BC2F3888D10050E896 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				FA6E02C02F3888D10050E896 /* PBXTargetDependency */,
+			);
+			name = "money-exchangerTests";
+			productName = "money-exchangerTests";
+			productReference = FA6E02BE2F3888D10050E896 /* money-exchangerTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		FA6E02C72F3888D10050E896 /* money-exchangerUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = FA6E02D82F3888D10050E896 /* Build configuration list for PBXNativeTarget "money-exchangerUITests" */;
+			buildPhases = (
+				FA6E02C42F3888D10050E896 /* Sources */,
+				FA6E02C52F3888D10050E896 /* Frameworks */,
+				FA6E02C62F3888D10050E896 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				FA6E02CA2F3888D10050E896 /* PBXTargetDependency */,
+			);
+			name = "money-exchangerUITests";
+			productName = "money-exchangerUITests";
+			productReference = FA6E02C82F3888D10050E896 /* money-exchangerUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		FA6E02A62F3888CD0050E896 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1400;
+				LastUpgradeCheck = 1400;
+				TargetAttributes = {
+					FA6E02AD2F3888CD0050E896 = {
+						CreatedOnToolsVersion = 14.0.1;
+					};
+					FA6E02BD2F3888D10050E896 = {
+						CreatedOnToolsVersion = 14.0.1;
+						TestTargetID = FA6E02AD2F3888CD0050E896;
+					};
+					FA6E02C72F3888D10050E896 = {
+						CreatedOnToolsVersion = 14.0.1;
+						TestTargetID = FA6E02AD2F3888CD0050E896;
+					};
+				};
+			};
+			buildConfigurationList = FA6E02A92F3888CD0050E896 /* Build configuration list for PBXProject "money-exchanger" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = FA6E02A52F3888CD0050E896;
+			packageReferences = (
+				FAB8C4C72F3C5D0D00ED6920 /* XCRemoteSwiftPackageReference "ObjectMapper" */,
+				FACBCED72F3E3242004754F5 /* XCRemoteSwiftPackageReference "AEXML" */,
+				FACE9CED2F45E9EF00A964A7 /* XCRemoteSwiftPackageReference "AlertToast" */,
+			);
+			productRefGroup = FA6E02AF2F3888CD0050E896 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				FA6E02AD2F3888CD0050E896 /* money-exchanger */,
+				FA6E02BD2F3888D10050E896 /* money-exchangerTests */,
+				FA6E02C72F3888D10050E896 /* money-exchangerUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		FA6E02AC2F3888CD0050E896 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FAE434CB2F38B12C00FBF86B /* Roboto_SemiCondensed-Regular.ttf in Resources */,
+				FAE434BF2F38B12C00FBF86B /* Roboto_Condensed-ThinItalic.ttf in Resources */,
+				FAE434682F38B12C00FBF86B /* Roboto_SemiCondensed-BlackItalic.ttf in Resources */,
+				FAE4344D2F38B12B00FBF86B /* Roboto_SemiCondensed-BoldItalic.ttf in Resources */,
+				FAE4347A2F38B12C00FBF86B /* Roboto_SemiCondensed-Bold.ttf in Resources */,
+				FAE434DD2F38B12C00FBF86B /* Roboto-Black.ttf in Resources */,
+				FAE434922F38B12C00FBF86B /* Roboto_SemiCondensed-MediumItalic.ttf in Resources */,
+				FAE434CE2F38B12C00FBF86B /* Roboto-SemiBold.ttf in Resources */,
+				FAE434772F38B12C00FBF86B /* Roboto_SemiCondensed-Medium.ttf in Resources */,
+				FAE4346B2F38B12C00FBF86B /* Roboto-Regular.ttf in Resources */,
+				FAE434A12F38B12C00FBF86B /* Roboto_Condensed-Bold.ttf in Resources */,
+				FAE434C82F38B12C00FBF86B /* Roboto-LightItalic.ttf in Resources */,
+				FAE4349B2F38B12C00FBF86B /* Roboto_Condensed-BlackItalic.ttf in Resources */,
+				FA6E02B92F3888D00050E896 /* Preview Assets.xcassets in Resources */,
+				FAE434C22F38B12C00FBF86B /* Roboto_Condensed-MediumItalic.ttf in Resources */,
+				FAE434E02F38B12C00FBF86B /* Roboto_Condensed-LightItalic.ttf in Resources */,
+				FAE434D72F38B12C00FBF86B /* Roboto-Bold.ttf in Resources */,
+				FAE434862F38B12C00FBF86B /* Roboto-SemiBoldItalic.ttf in Resources */,
+				FAE434E92F38B12C00FBF86B /* OFL.txt in Resources */,
+				FAE434832F38B12C00FBF86B /* Roboto_SemiCondensed-Thin.ttf in Resources */,
+				FAE434A72F38B12C00FBF86B /* Roboto_SemiCondensed-Italic.ttf in Resources */,
+				FAE434BC2F38B12C00FBF86B /* Roboto_Condensed-ExtraLight.ttf in Resources */,
+				FAE434B92F38B12C00FBF86B /* Roboto-BoldItalic.ttf in Resources */,
+				FAE434D42F38B12C00FBF86B /* Roboto-BlackItalic.ttf in Resources */,
+				FAE434B02F38B12C00FBF86B /* Roboto-ThinItalic.ttf in Resources */,
+				FAE4348F2F38B12C00FBF86B /* Roboto_SemiCondensed-Light.ttf in Resources */,
+				FAE434AD2F38B12C00FBF86B /* Roboto-ExtraLight.ttf in Resources */,
+				FAE434502F38B12B00FBF86B /* Roboto_Condensed-ExtraBoldItalic.ttf in Resources */,
+				FAE434A42F38B12C00FBF86B /* Roboto_Condensed-Medium.ttf in Resources */,
+				FAE434622F38B12B00FBF86B /* Roboto_SemiCondensed-SemiBold.ttf in Resources */,
+				FAE4346E2F38B12C00FBF86B /* Roboto_Condensed-Italic.ttf in Resources */,
+				FAE4345C2F38B12B00FBF86B /* Roboto_Condensed-Black.ttf in Resources */,
+				FAE4349E2F38B12C00FBF86B /* Roboto_Condensed-Regular.ttf in Resources */,
+				FAE434EC2F38B12C00FBF86B /* README.txt in Resources */,
+				FAE434712F38B12C00FBF86B /* Roboto_Condensed-SemiBold.ttf in Resources */,
+				FAE434B62F38B12C00FBF86B /* Roboto_Condensed-Thin.ttf in Resources */,
+				FAE434952F38B12C00FBF86B /* Roboto-ExtraLightItalic.ttf in Resources */,
+				FAE434472F38B12B00FBF86B /* Roboto_SemiCondensed-ExtraLightItalic.ttf in Resources */,
+				FAE434562F38B12B00FBF86B /* Roboto_SemiCondensed-ThinItalic.ttf in Resources */,
+				FAE434652F38B12C00FBF86B /* Roboto_SemiCondensed-ExtraBold.ttf in Resources */,
+				FAE4345F2F38B12B00FBF86B /* Roboto_SemiCondensed-SemiBoldItalic.ttf in Resources */,
+				FAE434AA2F38B12C00FBF86B /* Roboto_Condensed-BoldItalic.ttf in Resources */,
+				FAE4344A2F38B12B00FBF86B /* Roboto_Condensed-ExtraLightItalic.ttf in Resources */,
+				FAE434D12F38B12C00FBF86B /* Roboto-Italic.ttf in Resources */,
+				FAE434E32F38B12C00FBF86B /* Roboto_Condensed-Light.ttf in Resources */,
+				FAE434E62F38B12C00FBF86B /* Roboto-Italic-VariableFont_wdth,wght.ttf in Resources */,
+				FA6E02B62F3888D00050E896 /* Assets.xcassets in Resources */,
+				FAE434532F38B12B00FBF86B /* Roboto-Light.ttf in Resources */,
+				FAE434DA2F38B12C00FBF86B /* Roboto-Thin.ttf in Resources */,
+				FAE434442F38B12B00FBF86B /* Roboto-Medium.ttf in Resources */,
+				FAE434B32F38B12C00FBF86B /* Roboto_Condensed-SemiBoldItalic.ttf in Resources */,
+				FAE434742F38B12C00FBF86B /* Roboto-MediumItalic.ttf in Resources */,
+				FAE4347D2F38B12C00FBF86B /* Roboto_SemiCondensed-LightItalic.ttf in Resources */,
+				FAE434982F38B12C00FBF86B /* Roboto_Condensed-ExtraBold.ttf in Resources */,
+				FAE4348C2F38B12C00FBF86B /* Roboto_SemiCondensed-ExtraBoldItalic.ttf in Resources */,
+				FAE434802F38B12C00FBF86B /* Roboto-ExtraBoldItalic.ttf in Resources */,
+				FAE434EF2F38B12C00FBF86B /* Roboto-VariableFont_wdth,wght.ttf in Resources */,
+				FAE434C52F38B12C00FBF86B /* Roboto-ExtraBold.ttf in Resources */,
+				FAE434592F38B12B00FBF86B /* Roboto_SemiCondensed-ExtraLight.ttf in Resources */,
+				FAE434892F38B12C00FBF86B /* Roboto_SemiCondensed-Black.ttf in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FA6E02BC2F3888D10050E896 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FAE434F02F38B12C00FBF86B /* Roboto-VariableFont_wdth,wght.ttf in Resources */,
+				FAE434AB2F38B12C00FBF86B /* Roboto_Condensed-BoldItalic.ttf in Resources */,
+				FAE434842F38B12C00FBF86B /* Roboto_SemiCondensed-Thin.ttf in Resources */,
+				FAE434DB2F38B12C00FBF86B /* Roboto-Thin.ttf in Resources */,
+				FAE434CF2F38B12C00FBF86B /* Roboto-SemiBold.ttf in Resources */,
+				FAE434BD2F38B12C00FBF86B /* Roboto_Condensed-ExtraLight.ttf in Resources */,
+				FAE434C62F38B12C00FBF86B /* Roboto-ExtraBold.ttf in Resources */,
+				FAE434872F38B12C00FBF86B /* Roboto-SemiBoldItalic.ttf in Resources */,
+				FAE434752F38B12C00FBF86B /* Roboto-MediumItalic.ttf in Resources */,
+				FAE434602F38B12B00FBF86B /* Roboto_SemiCondensed-SemiBoldItalic.ttf in Resources */,
+				FAE434E72F38B12C00FBF86B /* Roboto-Italic-VariableFont_wdth,wght.ttf in Resources */,
+				FAE434512F38B12B00FBF86B /* Roboto_Condensed-ExtraBoldItalic.ttf in Resources */,
+				FAE434B12F38B12C00FBF86B /* Roboto-ThinItalic.ttf in Resources */,
+				FAE434A82F38B12C00FBF86B /* Roboto_SemiCondensed-Italic.ttf in Resources */,
+				FAE4348D2F38B12C00FBF86B /* Roboto_SemiCondensed-ExtraBoldItalic.ttf in Resources */,
+				FAE434EA2F38B12C00FBF86B /* OFL.txt in Resources */,
+				FAE4344E2F38B12B00FBF86B /* Roboto_SemiCondensed-BoldItalic.ttf in Resources */,
+				FAE434ED2F38B12C00FBF86B /* README.txt in Resources */,
+				FAE434542F38B12B00FBF86B /* Roboto-Light.ttf in Resources */,
+				FAE4346F2F38B12C00FBF86B /* Roboto_Condensed-Italic.ttf in Resources */,
+				FAE434932F38B12C00FBF86B /* Roboto_SemiCondensed-MediumItalic.ttf in Resources */,
+				FAE434B72F38B12C00FBF86B /* Roboto_Condensed-Thin.ttf in Resources */,
+				FAE434A52F38B12C00FBF86B /* Roboto_Condensed-Medium.ttf in Resources */,
+				FAE434E12F38B12C00FBF86B /* Roboto_Condensed-LightItalic.ttf in Resources */,
+				FAE434A22F38B12C00FBF86B /* Roboto_Condensed-Bold.ttf in Resources */,
+				FAE4347B2F38B12C00FBF86B /* Roboto_SemiCondensed-Bold.ttf in Resources */,
+				FAE434C32F38B12C00FBF86B /* Roboto_Condensed-MediumItalic.ttf in Resources */,
+				FAE434902F38B12C00FBF86B /* Roboto_SemiCondensed-Light.ttf in Resources */,
+				FAE434BA2F38B12C00FBF86B /* Roboto-BoldItalic.ttf in Resources */,
+				FAE434632F38B12C00FBF86B /* Roboto_SemiCondensed-SemiBold.ttf in Resources */,
+				FAE434E42F38B12C00FBF86B /* Roboto_Condensed-Light.ttf in Resources */,
+				FAE434452F38B12B00FBF86B /* Roboto-Medium.ttf in Resources */,
+				FAE434782F38B12C00FBF86B /* Roboto_SemiCondensed-Medium.ttf in Resources */,
+				FAE434692F38B12C00FBF86B /* Roboto_SemiCondensed-BlackItalic.ttf in Resources */,
+				FAE4345D2F38B12B00FBF86B /* Roboto_Condensed-Black.ttf in Resources */,
+				FAE434812F38B12C00FBF86B /* Roboto-ExtraBoldItalic.ttf in Resources */,
+				FAE4347E2F38B12C00FBF86B /* Roboto_SemiCondensed-LightItalic.ttf in Resources */,
+				FAE4346C2F38B12C00FBF86B /* Roboto-Regular.ttf in Resources */,
+				FAE434C02F38B12C00FBF86B /* Roboto_Condensed-ThinItalic.ttf in Resources */,
+				FAE4349C2F38B12C00FBF86B /* Roboto_Condensed-BlackItalic.ttf in Resources */,
+				FAE434C92F38B12C00FBF86B /* Roboto-LightItalic.ttf in Resources */,
+				FAE434DE2F38B12C00FBF86B /* Roboto-Black.ttf in Resources */,
+				FAE434B42F38B12C00FBF86B /* Roboto_Condensed-SemiBoldItalic.ttf in Resources */,
+				FAE4349F2F38B12C00FBF86B /* Roboto_Condensed-Regular.ttf in Resources */,
+				FAE4348A2F38B12C00FBF86B /* Roboto_SemiCondensed-Black.ttf in Resources */,
+				FAE434D22F38B12C00FBF86B /* Roboto-Italic.ttf in Resources */,
+				FAE434D52F38B12C00FBF86B /* Roboto-BlackItalic.ttf in Resources */,
+				FAE434AE2F38B12C00FBF86B /* Roboto-ExtraLight.ttf in Resources */,
+				FAE4344B2F38B12B00FBF86B /* Roboto_Condensed-ExtraLightItalic.ttf in Resources */,
+				FAE4345A2F38B12B00FBF86B /* Roboto_SemiCondensed-ExtraLight.ttf in Resources */,
+				FAE434D82F38B12C00FBF86B /* Roboto-Bold.ttf in Resources */,
+				FAE434962F38B12C00FBF86B /* Roboto-ExtraLightItalic.ttf in Resources */,
+				FAE434722F38B12C00FBF86B /* Roboto_Condensed-SemiBold.ttf in Resources */,
+				FAE434662F38B12C00FBF86B /* Roboto_SemiCondensed-ExtraBold.ttf in Resources */,
+				FAE434CC2F38B12C00FBF86B /* Roboto_SemiCondensed-Regular.ttf in Resources */,
+				FAE434572F38B12B00FBF86B /* Roboto_SemiCondensed-ThinItalic.ttf in Resources */,
+				FAE434992F38B12C00FBF86B /* Roboto_Condensed-ExtraBold.ttf in Resources */,
+				FAE434482F38B12B00FBF86B /* Roboto_SemiCondensed-ExtraLightItalic.ttf in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FA6E02C62F3888D10050E896 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FAE434F12F38B12C00FBF86B /* Roboto-VariableFont_wdth,wght.ttf in Resources */,
+				FAE434AC2F38B12C00FBF86B /* Roboto_Condensed-BoldItalic.ttf in Resources */,
+				FAE434852F38B12C00FBF86B /* Roboto_SemiCondensed-Thin.ttf in Resources */,
+				FAE434DC2F38B12C00FBF86B /* Roboto-Thin.ttf in Resources */,
+				FAE434D02F38B12C00FBF86B /* Roboto-SemiBold.ttf in Resources */,
+				FAE434BE2F38B12C00FBF86B /* Roboto_Condensed-ExtraLight.ttf in Resources */,
+				FAE434C72F38B12C00FBF86B /* Roboto-ExtraBold.ttf in Resources */,
+				FAE434882F38B12C00FBF86B /* Roboto-SemiBoldItalic.ttf in Resources */,
+				FAE434762F38B12C00FBF86B /* Roboto-MediumItalic.ttf in Resources */,
+				FAE434612F38B12B00FBF86B /* Roboto_SemiCondensed-SemiBoldItalic.ttf in Resources */,
+				FAE434E82F38B12C00FBF86B /* Roboto-Italic-VariableFont_wdth,wght.ttf in Resources */,
+				FAE434522F38B12B00FBF86B /* Roboto_Condensed-ExtraBoldItalic.ttf in Resources */,
+				FAE434B22F38B12C00FBF86B /* Roboto-ThinItalic.ttf in Resources */,
+				FAE434A92F38B12C00FBF86B /* Roboto_SemiCondensed-Italic.ttf in Resources */,
+				FAE4348E2F38B12C00FBF86B /* Roboto_SemiCondensed-ExtraBoldItalic.ttf in Resources */,
+				FAE434EB2F38B12C00FBF86B /* OFL.txt in Resources */,
+				FAE4344F2F38B12B00FBF86B /* Roboto_SemiCondensed-BoldItalic.ttf in Resources */,
+				FAE434EE2F38B12C00FBF86B /* README.txt in Resources */,
+				FAE434552F38B12B00FBF86B /* Roboto-Light.ttf in Resources */,
+				FAE434702F38B12C00FBF86B /* Roboto_Condensed-Italic.ttf in Resources */,
+				FAE434942F38B12C00FBF86B /* Roboto_SemiCondensed-MediumItalic.ttf in Resources */,
+				FAE434B82F38B12C00FBF86B /* Roboto_Condensed-Thin.ttf in Resources */,
+				FAE434A62F38B12C00FBF86B /* Roboto_Condensed-Medium.ttf in Resources */,
+				FAE434E22F38B12C00FBF86B /* Roboto_Condensed-LightItalic.ttf in Resources */,
+				FAE434A32F38B12C00FBF86B /* Roboto_Condensed-Bold.ttf in Resources */,
+				FAE4347C2F38B12C00FBF86B /* Roboto_SemiCondensed-Bold.ttf in Resources */,
+				FAE434C42F38B12C00FBF86B /* Roboto_Condensed-MediumItalic.ttf in Resources */,
+				FAE434912F38B12C00FBF86B /* Roboto_SemiCondensed-Light.ttf in Resources */,
+				FAE434BB2F38B12C00FBF86B /* Roboto-BoldItalic.ttf in Resources */,
+				FAE434642F38B12C00FBF86B /* Roboto_SemiCondensed-SemiBold.ttf in Resources */,
+				FAE434E52F38B12C00FBF86B /* Roboto_Condensed-Light.ttf in Resources */,
+				FAE434462F38B12B00FBF86B /* Roboto-Medium.ttf in Resources */,
+				FAE434792F38B12C00FBF86B /* Roboto_SemiCondensed-Medium.ttf in Resources */,
+				FAE4346A2F38B12C00FBF86B /* Roboto_SemiCondensed-BlackItalic.ttf in Resources */,
+				FAE4345E2F38B12B00FBF86B /* Roboto_Condensed-Black.ttf in Resources */,
+				FAE434822F38B12C00FBF86B /* Roboto-ExtraBoldItalic.ttf in Resources */,
+				FAE4347F2F38B12C00FBF86B /* Roboto_SemiCondensed-LightItalic.ttf in Resources */,
+				FAE4346D2F38B12C00FBF86B /* Roboto-Regular.ttf in Resources */,
+				FAE434C12F38B12C00FBF86B /* Roboto_Condensed-ThinItalic.ttf in Resources */,
+				FAE4349D2F38B12C00FBF86B /* Roboto_Condensed-BlackItalic.ttf in Resources */,
+				FAE434CA2F38B12C00FBF86B /* Roboto-LightItalic.ttf in Resources */,
+				FAE434DF2F38B12C00FBF86B /* Roboto-Black.ttf in Resources */,
+				FAE434B52F38B12C00FBF86B /* Roboto_Condensed-SemiBoldItalic.ttf in Resources */,
+				FAE434A02F38B12C00FBF86B /* Roboto_Condensed-Regular.ttf in Resources */,
+				FAE4348B2F38B12C00FBF86B /* Roboto_SemiCondensed-Black.ttf in Resources */,
+				FAE434D32F38B12C00FBF86B /* Roboto-Italic.ttf in Resources */,
+				FAE434D62F38B12C00FBF86B /* Roboto-BlackItalic.ttf in Resources */,
+				FAE434AF2F38B12C00FBF86B /* Roboto-ExtraLight.ttf in Resources */,
+				FAE4344C2F38B12B00FBF86B /* Roboto_Condensed-ExtraLightItalic.ttf in Resources */,
+				FAE4345B2F38B12B00FBF86B /* Roboto_SemiCondensed-ExtraLight.ttf in Resources */,
+				FAE434D92F38B12C00FBF86B /* Roboto-Bold.ttf in Resources */,
+				FAE434972F38B12C00FBF86B /* Roboto-ExtraLightItalic.ttf in Resources */,
+				FAE434732F38B12C00FBF86B /* Roboto_Condensed-SemiBold.ttf in Resources */,
+				FAE434672F38B12C00FBF86B /* Roboto_SemiCondensed-ExtraBold.ttf in Resources */,
+				FAE434CD2F38B12C00FBF86B /* Roboto_SemiCondensed-Regular.ttf in Resources */,
+				FAE434582F38B12B00FBF86B /* Roboto_SemiCondensed-ThinItalic.ttf in Resources */,
+				FAE4349A2F38B12C00FBF86B /* Roboto_Condensed-ExtraBold.ttf in Resources */,
+				FAE434492F38B12B00FBF86B /* Roboto_SemiCondensed-ExtraLightItalic.ttf in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		FA6E02AA2F3888CD0050E896 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FAB8C4CB2F3C5EF800ED6920 /* Currency.swift in Sources */,
+				FA41076F2F3CE1BF00B6B60A /* Fetcher.swift in Sources */,
+				FA6E02B22F3888CD0050E896 /* money_exchangerApp.swift in Sources */,
+				FA5986D62F3DB7B1006F21BE /* EurRatesXmlMapper.swift in Sources */,
+				FABCA9562F3B37D6005A163B /* MainViewObserver.swift in Sources */,
+				FA4107732F3CEBF500B6B60A /* EurRatesJsonMapper.swift in Sources */,
+				FACBCEDB2F3E3606004754F5 /* CurrenciesStore.swift in Sources */,
+				FAE434052F38B0D700FBF86B /* MainView.swift in Sources */,
+				FAB8C4C42F3C5CCD00ED6920 /* Country.swift in Sources */,
+				FA4765BD2F39E25000578D90 /* CommonTypes.swift in Sources */,
+				FAB8C4CF2F3C5FE700ED6920 /* CountriesStore.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FA6E02BA2F3888D10050E896 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FAB8C4CC2F3C5EF800ED6920 /* Currency.swift in Sources */,
+				FA4107702F3CE1BF00B6B60A /* Fetcher.swift in Sources */,
+				FA6E02C32F3888D10050E896 /* money_exchangerTests.swift in Sources */,
+				FA5986D72F3DB7B1006F21BE /* EurRatesXmlMapper.swift in Sources */,
+				FABCA9572F3B37D6005A163B /* MainViewObserver.swift in Sources */,
+				FA4107742F3CEBF500B6B60A /* EurRatesJsonMapper.swift in Sources */,
+				FACBCEDC2F3E3606004754F5 /* CurrenciesStore.swift in Sources */,
+				FAE434062F38B0D700FBF86B /* MainView.swift in Sources */,
+				FAB8C4C52F3C5CCD00ED6920 /* Country.swift in Sources */,
+				FA4765BE2F39E25000578D90 /* CommonTypes.swift in Sources */,
+				FAB8C4D02F3C5FE700ED6920 /* CountriesStore.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FA6E02C42F3888D10050E896 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FACBCEDD2F3E3606004754F5 /* CurrenciesStore.swift in Sources */,
+				FA4107752F3CEBF500B6B60A /* EurRatesJsonMapper.swift in Sources */,
+				FAB8C4D12F3C5FE700ED6920 /* CountriesStore.swift in Sources */,
+				FABCA9582F3B37D6005A163B /* MainViewObserver.swift in Sources */,
+				FA6E02CD2F3888D10050E896 /* money_exchangerUITests.swift in Sources */,
+				FAE434072F38B0D700FBF86B /* MainView.swift in Sources */,
+				FA5986D82F3DB7B1006F21BE /* EurRatesXmlMapper.swift in Sources */,
+				FA4765BF2F39E25000578D90 /* CommonTypes.swift in Sources */,
+				FAB8C4C62F3C5CCD00ED6920 /* Country.swift in Sources */,
+				FAB8C4CD2F3C5EF800ED6920 /* Currency.swift in Sources */,
+				FA6E02CF2F3888D10050E896 /* money_exchangerUITestsLaunchTests.swift in Sources */,
+				FA4107712F3CE1BF00B6B60A /* Fetcher.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		FA6E02C02F3888D10050E896 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = FA6E02AD2F3888CD0050E896 /* money-exchanger */;
+			targetProxy = FA6E02BF2F3888D10050E896 /* PBXContainerItemProxy */;
+		};
+		FA6E02CA2F3888D10050E896 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = FA6E02AD2F3888CD0050E896 /* money-exchanger */;
+			targetProxy = FA6E02C92F3888D10050E896 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		FA6E02D02F3888D10050E896 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		FA6E02D12F3888D10050E896 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		FA6E02D32F3888D10050E896 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"money-exchanger/Preview Content\"";
+				DEVELOPMENT_TEAM = R3XPH5TX6F;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "money-exchanger/Info.plist";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.mqt.money-exchanger";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		FA6E02D42F3888D10050E896 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"money-exchanger/Preview Content\"";
+				DEVELOPMENT_TEAM = R3XPH5TX6F;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "money-exchanger/Info.plist";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.mqt.money-exchanger";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		FA6E02D62F3888D10050E896 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = R3XPH5TX6F;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.mqt.money-exchangerTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/money-exchanger.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/money-exchanger";
+			};
+			name = Debug;
+		};
+		FA6E02D72F3888D10050E896 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = R3XPH5TX6F;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.mqt.money-exchangerTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/money-exchanger.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/money-exchanger";
+			};
+			name = Release;
+		};
+		FA6E02D92F3888D10050E896 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = R3XPH5TX6F;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.mqt.money-exchangerUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = "money-exchanger";
+			};
+			name = Debug;
+		};
+		FA6E02DA2F3888D10050E896 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = R3XPH5TX6F;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.mqt.money-exchangerUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = "money-exchanger";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		FA6E02A92F3888CD0050E896 /* Build configuration list for PBXProject "money-exchanger" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FA6E02D02F3888D10050E896 /* Debug */,
+				FA6E02D12F3888D10050E896 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		FA6E02D22F3888D10050E896 /* Build configuration list for PBXNativeTarget "money-exchanger" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FA6E02D32F3888D10050E896 /* Debug */,
+				FA6E02D42F3888D10050E896 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		FA6E02D52F3888D10050E896 /* Build configuration list for PBXNativeTarget "money-exchangerTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FA6E02D62F3888D10050E896 /* Debug */,
+				FA6E02D72F3888D10050E896 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		FA6E02D82F3888D10050E896 /* Build configuration list for PBXNativeTarget "money-exchangerUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FA6E02D92F3888D10050E896 /* Debug */,
+				FA6E02DA2F3888D10050E896 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		FAB8C4C72F3C5D0D00ED6920 /* XCRemoteSwiftPackageReference "ObjectMapper" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/tristanhimmelman/ObjectMapper.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 4.0.0;
+			};
+		};
+		FACBCED72F3E3242004754F5 /* XCRemoteSwiftPackageReference "AEXML" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/tadija/AEXML.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 4.0.0;
+			};
+		};
+		FACE9CED2F45E9EF00A964A7 /* XCRemoteSwiftPackageReference "AlertToast" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/elai950/AlertToast.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 1.0.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		FAB8C4C82F3C5D0D00ED6920 /* ObjectMapper */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = FAB8C4C72F3C5D0D00ED6920 /* XCRemoteSwiftPackageReference "ObjectMapper" */;
+			productName = ObjectMapper;
+		};
+		FACBCED82F3E3242004754F5 /* AEXML */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = FACBCED72F3E3242004754F5 /* XCRemoteSwiftPackageReference "AEXML" */;
+			productName = AEXML;
+		};
+		FACE9CEE2F45E9EF00A964A7 /* AlertToast */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = FACE9CED2F45E9EF00A964A7 /* XCRemoteSwiftPackageReference "AlertToast" */;
+			productName = AlertToast;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = FA6E02A62F3888CD0050E896 /* Project object */;
+}
